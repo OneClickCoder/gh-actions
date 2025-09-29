@@ -1,0 +1,11 @@
+name: First Workflow
+on: workflow_dispatch #this eables the unser to manualy trigger the workflow on: keyword is used to trigger based on the event
+jobs: 
+  first_job: #user defined name for the a job
+    runs-on: ubuntu-latest #https://github.com/actions/runner-images
+    steps:
+      - name: Print greeting
+        run: echo "Hello world!"
+      - name: Print bye
+        run: echo "Done -see ya bye!"
+    
